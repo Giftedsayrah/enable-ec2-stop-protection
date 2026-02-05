@@ -42,7 +42,7 @@ In the dialog box:
 - Select **Enable**
 
 - Click **Save**
-- 
+  
 ![Enable Stop Protection](images/06-enable-stop-protection.png)
 
 ## Step 7: Verify Stop Protection Status
