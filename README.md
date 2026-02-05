@@ -6,6 +6,7 @@ EC2 Stop Protection is a safety feature that prevents an instance from being sto
 
 ## Step 1: Log in to AWS Console
 Sign in to the AWS Management Console using your credentials.
+
 Ensure the region in the top-right corner is set to **us-east-1 (N. Virginia)**.
 ![AWS Console Login](images/01-aws-console-login.png)
 
@@ -21,19 +22,27 @@ Locate the instance named **devops-ec2** and select it by clicking the checkbox 
 ![Select EC2 Instance](images/04-select-instance.png)
 
 ## Step 5: Open Stop Protection Settings
+
 With the instance selected, click **Actions** at the top.
+
 Navigate to:  
+
 **Instance settings → Change stop protection**
 ![Change Stop Protection Menu](images/05-change-stop-protection.png)
 
 ## Step 6: Enable Stop Protection
+
 In the dialog box:
+
 - Select **Enable**
+
 - Click **Save**
 ![Enable Stop Protection](images/06-enable-stop-protection.png)
 
 ## Step 7: Verify Stop Protection Status
+
 Select the instance and scroll to the **Details** tab.
+
 Confirm that **Stop protection** is set to **Enabled**.
 ![Stop Protection Enabled](images/07-stop-protection-enabled.png)
 
