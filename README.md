@@ -50,7 +50,7 @@ In the dialog box:
 - Select the instance and scroll to the **Details** tab.
 
 - Confirm that **Stop protection** is set to **Enabled**.
-- 
+
 ![Stop Protection Enabled](images/07-stop-protection-enabled.png)
 
 ## Conclusion
